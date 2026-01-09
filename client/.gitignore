@@ -29,8 +29,9 @@ dist-ssr
 
 
 
-# Environment variables
+# Environment files
 .env
 *.env
 server/.env
 client/.env
+
